@@ -7,6 +7,9 @@ score so a person can check it.
 **Risk signals identify filings worth reviewing. They do not establish fraud, wrongdoing, or intent.**
 Scores are not probabilities, and VERITAS is not a fraud detector.
 
+**Live demo:** <https://veritas-demo-0k68.onrender.com> (fictional example companies only; the first visit
+can be slow while the free host wakes up).
+
 ## Run the app
 
 ```bash
